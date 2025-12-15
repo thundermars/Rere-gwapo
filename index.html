@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rhemars Udarbe - Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav id="navMenu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <div class="section-content">
+      <img src="./mars.jpg" alt="Rhemars Udarbe" class="profile-image">
+      <h1>Rhemars Udarbe</h1>
+      <p class="tagline">Java Expert • Basketball MVP • Software Developer</p>
+    </div>
+    <div class="scroll-indicator"></div>
+  </section>
+
+  <section id="about">
+    <div class="section-content">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Rhemars! I'm an accomplished basketball player who achieved MVP at BISU. 
+        I am a passionate and hardworking individual who loves learning new skills 
+        and finding creative solutions to challenges. I'm focused on improving myself every day, 
+        and value honesty, growth, and meaningful connections with others.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-content">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">☕</div>
+          <h3>Java Expert</h3>
+          <p>Proficient in Java development and object-oriented programming</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🏀</div>
+          <h3>Basketball Player</h3>
+          <p>MVP award winner at BISU with exceptional athletic skills</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>Software Expert</h3>
+          <p>Experienced in building robust software solutions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-content">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-icon">🚗</div>
+          <h3>Online Car Rental System</h3>
+          <p>
+            A web-based platform that allows customers to easily browse, book, and manage rental cars online. 
+            The system is designed to provide convenience to users and streamline operations for rental companies.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Web App</span>
+            <span class="tag">Database</span>
+            <span class="tag">Booking</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">☕</div>
+          <h3>Cafe Point of Sale System</h3>
+          <p>
+            A comprehensive POS system designed for cafes and coffee shops. Features include order management, 
+            inventory tracking, sales reporting, and real-time transaction processing to enhance business efficiency.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Java</span>
+            <span class="tag">POS</span>
+            <span class="tag">Inventory</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🎓</div>
+          <h3>Student Registration System</h3>
+          <p>
+            A digital registration system that simplifies student enrollment processes. Manages student information, 
+            course selections, class schedules, and generates enrollment reports for educational institutions.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Education</span>
+            <span class="tag">Database</span>
+            <span class="tag">Admin Panel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-content">
+      <h2>Get In Touch</h2>
+      <div class="contact-container">
+        <div class="contact-form">
+          <h3>Send Me a Message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your name">
+              <span class="error-message">Please enter your name</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="your.email@example.com">
+              <span class="error-message">Please enter a valid email address</span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Your message here..."></textarea>
+              <span class="error-message">Please enter a message</span>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+            <div class="success-message" id="successMessage">
+              ✓ Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Address</strong><br>
+              Cabad, Balilihan, Bohol
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong><br>
+              <a href="mailto:udarberhemars@mail.com">udarberhemars@mail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="./scripts.js"></script>
+</body>
+</html>
